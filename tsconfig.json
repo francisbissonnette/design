@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "declaration": true,
+    "outDir": "dist",
+    "types": ["vite/client", "node"],
+    "baseUrl": "./src"
+  },
+  "include": ["src"],
+  "exclude": ["dist", "node_modules", "storybook-static"]
+}

@@ -1,0 +1,43 @@
+.cds-text-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cds-text-input__label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--cds-color-text-primary);
+}
+
+.cds-text-input__field {
+  appearance: none;
+  border-radius: var(--cds-radius-sm);
+  border: 1px solid var(--cds-color-border-subtle);
+  padding: 0.625rem 0.75rem;
+  font-size: 1rem;
+  font-family: var(--cds-font-family);
+  background-color: var(--cds-color-background-layer);
+  color: var(--cds-color-text-primary);
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.cds-text-input__field:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(15, 98, 254, 0.2);
+  border-color: var(--cds-color-interactive-primary);
+}
+
+.cds-text-input__field--invalid {
+  border-color: var(--cds-color-interactive-danger);
+}
+
+.cds-text-input__helper {
+  font-size: 0.75rem;
+  color: var(--cds-color-text-secondary);
+}
+
+.cds-text-input__invalid {
+  font-size: 0.75rem;
+  color: var(--cds-color-interactive-danger);
+}

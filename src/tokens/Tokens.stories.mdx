@@ -1,0 +1,104 @@
+import { Meta, Title, Subtitle, Description, Stories, Primary } from '@storybook/blocks';
+import { carbonColors } from './colors';
+import { spacingScale } from './spacing';
+import { typographyScale } from './typography';
+
+<Meta title="Foundations/Design Tokens" />
+
+<Title>Design Tokens</Title>
+<Subtitle>Carbon-inspired primitives</Subtitle>
+<Description>
+  This design system ports the essential Carbon design tokens into a light-weight React-first
+  implementation. Use these tokens to stay aligned with IBM's visual language across themes and
+  components.
+</Description>
+
+## Colors
+
+<table>
+  <thead>
+    <tr>
+      <th>Token</th>
+      <th>Value</th>
+      <th>Swatch</th>
+    </tr>
+  </thead>
+  <tbody>
+    {Object.entries(carbonColors).map(([group, values]) =>
+      Object.entries(values).map(([token, value]) => (
+        <tr key={`${group}-${token}`}>
+          <td>{`${group}.${token}`}</td>
+          <td><code>{value}</code></td>
+          <td>
+            <span
+              style={{
+                display: 'inline-block',
+                width: '3rem',
+                height: '1.5rem',
+                borderRadius: '0.25rem',
+                border: '1px solid rgba(0,0,0,0.1)',
+                background: value
+              }}
+            />
+          </td>
+        </tr>
+      ))
+    )}
+  </tbody>
+</table>
+
+## Spacing
+
+<table>
+  <thead>
+    <tr>
+      <th>Token</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    {Object.entries(spacingScale).map(([token, value]) => (
+      <tr key={token}>
+        <td>{token}</td>
+        <td><code>{value}</code></td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+## Typography
+
+<table>
+  <thead>
+    <tr>
+      <th>Token</th>
+      <th>Sample</th>
+      <th>Styles</th>
+    </tr>
+  </thead>
+  <tbody>
+    {Object.entries(typographyScale).map(([token, value]) => (
+      <tr key={token}>
+        <td>{token}</td>
+        <td>
+          <span
+            style={{
+              fontSize: value.fontSize,
+              lineHeight: value.lineHeight,
+              fontWeight: value.fontWeight,
+              fontFamily: 'var(--cds-font-family)'
+            }}
+          >
+            The quick brown fox
+          </span>
+        </td>
+        <td>
+          <code>{`size ${value.fontSize} / line ${value.lineHeight} / weight ${value.fontWeight}`}</code>
+        </td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+<Primary />
+<Stories includePrimary={false} />

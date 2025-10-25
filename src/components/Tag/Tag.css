@@ -1,0 +1,51 @@
+.cds-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 999px;
+  background-color: var(--cds-color-border-subtle);
+  color: var(--cds-color-text-primary);
+}
+
+.cds-tag__label {
+  white-space: nowrap;
+}
+
+.cds-tag__close {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 0.875rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cds-tag--gray {
+  background-color: #e0e0e0;
+  color: #393939;
+}
+
+.cds-tag--blue {
+  background-color: #d0e2ff;
+  color: #0043ce;
+}
+
+.cds-tag--green {
+  background-color: #baecc3;
+  color: #0e6027;
+}
+
+.cds-tag--red {
+  background-color: #ffd7d9;
+  color: #a2191f;
+}
+
+.cds-tag--magenta {
+  background-color: #ffd6e8;
+  color: #9f1853;
+}
